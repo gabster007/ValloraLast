@@ -1,0 +1,38 @@
+[
+  {
+    "CNPJ_Companhia": "02.635.522/0001-95",
+    "Data_Referencia": "2023-03-31",
+    "Versao": "8",
+    "ID_Documento": "129807",
+    "Nome_Companhia": "JALLES MACHADO S.A.",
+    "ID_Capital_Social_Desdobramento": "31708",
+    "Data_Aprovacao": "2020-12-31",
+    "Tipo_Evento": "Desdobramento",
+    "Quantidade_Acoes_Ordinarias_Antes_Aprovacao": "456199",
+    "Quantidade_Acoes_Preferenciais_Antes_Aprovacao": "0",
+    "Quantidade_Total_Acoes_Antes_Aprovacao": "456199",
+    "Quantidade_Acoes_Ordinarias_Depois_Aprovacao": "228099500",
+    "Quantidade_Acoes_Preferenciais_Depois_Aprovacao": "0",
+    "Quantidade_Total_Acoes_Depois_Aprovacao": "228099500",
+    "Year": 2023,
+    "Source_File": "fre_cia_aberta_capital_social_desdobramento_2023.csv"
+  },
+  {
+    "CNPJ_Companhia": "06.981.381/0001-13",
+    "Data_Referencia": "2023-03-31",
+    "Versao": "9",
+    "ID_Documento": "129306",
+    "Nome_Companhia": "CTC - CENTRO DE TECNOLOGIA CANAVIEIRA S.A.",
+    "ID_Capital_Social_Desdobramento": "31707",
+    "Data_Aprovacao": "2020-10-21",
+    "Tipo_Evento": "Desdobramento",
+    "Quantidade_Acoes_Ordinarias_Antes_Aprovacao": "801870",
+    "Quantidade_Acoes_Preferenciais_Antes_Aprovacao": "0",
+    "Quantidade_Total_Acoes_Antes_Aprovacao": "801870",
+    "Quantidade_Acoes_Ordinarias_Depois_Aprovacao": "320748000",
+    "Quantidade_Acoes_Preferenciais_Depois_Aprovacao": "0",
+    "Quantidade_Total_Acoes_Depois_Aprovacao": "320748000",
+    "Year": 2023,
+    "Source_File": "fre_cia_aberta_capital_social_desdobramento_2023.csv"
+  }
+]

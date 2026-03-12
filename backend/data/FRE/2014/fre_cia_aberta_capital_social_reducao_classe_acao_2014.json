@@ -1,0 +1,122 @@
+[
+  {
+    "CNPJ_Companhia": "00.649.881/0001-76",
+    "Data_Referencia": "2014-01-01",
+    "Versao": "7",
+    "ID_Documento": "41883",
+    "Nome_Companhia": "GTD PARTICIPACOES SA",
+    "ID_Capital_Social_Reducao": "5357",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "81593777",
+    "Year": 2014,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2014.csv"
+  },
+  {
+    "CNPJ_Companhia": "01.258.945/0001-70",
+    "Data_Referencia": "2014-01-01",
+    "Versao": "3",
+    "ID_Documento": "46887",
+    "Nome_Companhia": "GRUCAI PARTICIPACOES S.A.",
+    "ID_Capital_Social_Reducao": "5857",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe B",
+    "Quantidade_Acoes": "9831",
+    "Year": 2014,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2014.csv"
+  },
+  {
+    "CNPJ_Companhia": "01.258.945/0001-70",
+    "Data_Referencia": "2014-01-01",
+    "Versao": "3",
+    "ID_Documento": "46887",
+    "Nome_Companhia": "GRUCAI PARTICIPACOES S.A.",
+    "ID_Capital_Social_Reducao": "5858",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "117102",
+    "Year": 2014,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2014.csv"
+  },
+  {
+    "CNPJ_Companhia": "02.762.113/0001-50",
+    "Data_Referencia": "2014-01-01",
+    "Versao": "3",
+    "ID_Documento": "46794",
+    "Nome_Companhia": "BRAZILIAN FINANCE E REAL ESTATE S.A.",
+    "ID_Capital_Social_Reducao": "5845",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "417",
+    "Year": 2014,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2014.csv"
+  },
+  {
+    "CNPJ_Companhia": "02.762.113/0001-50",
+    "Data_Referencia": "2014-01-01",
+    "Versao": "3",
+    "ID_Documento": "46794",
+    "Nome_Companhia": "BRAZILIAN FINANCE E REAL ESTATE S.A.",
+    "ID_Capital_Social_Reducao": "5845",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe B",
+    "Quantidade_Acoes": "190",
+    "Year": 2014,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2014.csv"
+  },
+  {
+    "CNPJ_Companhia": "07.253.321/0001-47",
+    "Data_Referencia": "2014-01-01",
+    "Versao": "1",
+    "ID_Documento": "38513",
+    "Nome_Companhia": "CARBOMIL SA MINER. E INDUSTRIA",
+    "ID_Capital_Social_Reducao": "4907",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "1",
+    "Year": 2014,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2014.csv"
+  },
+  {
+    "CNPJ_Companhia": "09.400.937/0001-29",
+    "Data_Referencia": "2014-01-01",
+    "Versao": "1",
+    "ID_Documento": "39024",
+    "Nome_Companhia": "BERNA PARTICIPAÇÕES SA",
+    "ID_Capital_Social_Reducao": "4991",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "225497",
+    "Year": 2014,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2014.csv"
+  },
+  {
+    "CNPJ_Companhia": "33.352.394/0001-04",
+    "Data_Referencia": "2014-01-01",
+    "Versao": "8",
+    "ID_Documento": "46588",
+    "Nome_Companhia": "CIA ESTADUAL DE ÁGUAS E ESGOTOS - CEDAE",
+    "ID_Capital_Social_Reducao": "5827",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "90050693404",
+    "Year": 2014,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2014.csv"
+  },
+  {
+    "CNPJ_Companhia": "62.002.886/0001-60",
+    "Data_Referencia": "2014-01-01",
+    "Versao": "18",
+    "ID_Documento": "46457",
+    "Nome_Companhia": "SAO PAULO TURISMO S.A.",
+    "ID_Capital_Social_Reducao": "5815",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "2939",
+    "Year": 2014,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2014.csv"
+  },
+  {
+    "CNPJ_Companhia": "62.002.886/0001-60",
+    "Data_Referencia": "2014-01-01",
+    "Versao": "18",
+    "ID_Documento": "46457",
+    "Nome_Companhia": "SAO PAULO TURISMO S.A.",
+    "ID_Capital_Social_Reducao": "5815",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe B",
+    "Quantidade_Acoes": "419",
+    "Year": 2014,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2014.csv"
+  }
+]

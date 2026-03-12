@@ -1,0 +1,53 @@
+/* assets/custom.css */
+.Select-menu-outer {
+    background-color: #333 !important;
+    color: #FFF !important;
+}
+.Select-option {
+    background-color: #333 !important;
+    color: #FFF !important;
+}
+.Select-option:hover {
+    background-color: #4CAF50 !important;
+    color: #FFF !important;
+}
+.Select-control {
+    background-color: #333 !important;
+    color: #FFF !important;
+    border: 1px solid #555 !important;
+}
+.Select-value-label {
+    color: #FFF !important;
+}
+.Select-placeholder {
+    color: #AAA !important;
+}
+.Select-input > input {
+    color: #FFF !important;
+}
+
+/* Table styling for beta table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #555;
+}
+th {
+    background-color: #333;
+    color: #FFF;
+}
+td {
+    background-color: #424242;
+    color: #FFF;
+}
+tr:nth-child(even) td {
+    background-color: #3a3a3a;
+}
+tr:hover td {
+    background-color: #4CAF50;
+}

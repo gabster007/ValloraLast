@@ -1,0 +1,14 @@
+fastapi==0.103.0
+uvicorn==0.23.2
+pandas==2.0.3
+yfinance==0.2.31
+langchain==0.0.352
+langchain-openai==0.0.8
+pydantic==2.3.0
+numpy==1.24.4
+tenacity==8.2.3
+pandas-ta==0.3.14b0
+python-dotenv==0.21
+networkx==3.4.2
+setuptools==75.2.0
+python-multipart

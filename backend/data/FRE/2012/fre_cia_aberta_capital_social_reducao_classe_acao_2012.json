@@ -1,0 +1,110 @@
+[
+  {
+    "CNPJ_Companhia": "01.258.945/0001-70",
+    "Data_Referencia": "2012-01-01",
+    "Versao": "3",
+    "ID_Documento": "26959",
+    "Nome_Companhia": "GRUCAI PARTICIPACOES S.A.",
+    "ID_Capital_Social_Reducao": "3527",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe B",
+    "Quantidade_Acoes": "9831",
+    "Year": 2012,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2012.csv"
+  },
+  {
+    "CNPJ_Companhia": "01.258.945/0001-70",
+    "Data_Referencia": "2012-01-01",
+    "Versao": "3",
+    "ID_Documento": "26959",
+    "Nome_Companhia": "GRUCAI PARTICIPACOES S.A.",
+    "ID_Capital_Social_Reducao": "3528",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "117102",
+    "Year": 2012,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2012.csv"
+  },
+  {
+    "CNPJ_Companhia": "07.253.321/0001-47",
+    "Data_Referencia": "2012-01-01",
+    "Versao": "1",
+    "ID_Documento": "18159",
+    "Nome_Companhia": "CARBOMIL SA MINER. E INDUSTRIA",
+    "ID_Capital_Social_Reducao": "2218",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "1",
+    "Year": 2012,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2012.csv"
+  },
+  {
+    "CNPJ_Companhia": "07.857.850/0001-50",
+    "Data_Referencia": "2012-01-01",
+    "Versao": "6",
+    "ID_Documento": "27588",
+    "Nome_Companhia": "GP INVESTMENTS, LTD.",
+    "ID_Capital_Social_Reducao": "3755",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "124680374",
+    "Year": 2012,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2012.csv"
+  },
+  {
+    "CNPJ_Companhia": "08.904.552/0001-36",
+    "Data_Referencia": "2012-01-01",
+    "Versao": "14",
+    "ID_Documento": "28055",
+    "Nome_Companhia": "LAEP INVESTMENTS LTD",
+    "ID_Capital_Social_Reducao": "3771",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "2412",
+    "Year": 2012,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2012.csv"
+  },
+  {
+    "CNPJ_Companhia": "08.904.552/0001-36",
+    "Data_Referencia": "2012-01-01",
+    "Versao": "14",
+    "ID_Documento": "28055",
+    "Nome_Companhia": "LAEP INVESTMENTS LTD",
+    "ID_Capital_Social_Reducao": "3772",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "40088674",
+    "Year": 2012,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2012.csv"
+  },
+  {
+    "CNPJ_Companhia": "09.400.937/0001-29",
+    "Data_Referencia": "2012-01-01",
+    "Versao": "3",
+    "ID_Documento": "27192",
+    "Nome_Companhia": "BERNA PARTICIPAÇÕES SA",
+    "ID_Capital_Social_Reducao": "3653",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "225497",
+    "Year": 2012,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2012.csv"
+  },
+  {
+    "CNPJ_Companhia": "24.956.666/0001-86",
+    "Data_Referencia": "2012-01-01",
+    "Versao": "3",
+    "ID_Documento": "19733",
+    "Nome_Companhia": "CLARION S/A AGROINDUSTRIAL",
+    "ID_Capital_Social_Reducao": "2463",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "1",
+    "Year": 2012,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2012.csv"
+  },
+  {
+    "CNPJ_Companhia": "33.352.394/0001-04",
+    "Data_Referencia": "2012-01-01",
+    "Versao": "6",
+    "ID_Documento": "28251",
+    "Nome_Companhia": "CIA ESTADUAL DE ÁGUAS E ESGOTOS - CEDAE",
+    "ID_Capital_Social_Reducao": "3788",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "90050693404",
+    "Year": 2012,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2012.csv"
+  }
+]

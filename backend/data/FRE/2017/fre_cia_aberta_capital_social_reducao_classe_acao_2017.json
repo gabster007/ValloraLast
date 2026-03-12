@@ -1,0 +1,74 @@
+[
+  {
+    "CNPJ_Companhia": "01.258.945/0001-70",
+    "Data_Referencia": "2017-01-01",
+    "Versao": "2",
+    "ID_Documento": "73875",
+    "Nome_Companhia": "GRUCAI PARTICIPACOES S.A.",
+    "ID_Capital_Social_Reducao": "8986",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe B",
+    "Quantidade_Acoes": "9831",
+    "Year": 2017,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2017.csv"
+  },
+  {
+    "CNPJ_Companhia": "01.258.945/0001-70",
+    "Data_Referencia": "2017-01-01",
+    "Versao": "2",
+    "ID_Documento": "73875",
+    "Nome_Companhia": "GRUCAI PARTICIPACOES S.A.",
+    "ID_Capital_Social_Reducao": "8987",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "117102",
+    "Year": 2017,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2017.csv"
+  },
+  {
+    "CNPJ_Companhia": "07.253.321/0001-47",
+    "Data_Referencia": "2017-01-01",
+    "Versao": "1",
+    "ID_Documento": "66324",
+    "Nome_Companhia": "CARBOMIL SA MINER. E INDUSTRIA",
+    "ID_Capital_Social_Reducao": "8123",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "1",
+    "Year": 2017,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2017.csv"
+  },
+  {
+    "CNPJ_Companhia": "33.352.394/0001-04",
+    "Data_Referencia": "2017-01-01",
+    "Versao": "4",
+    "ID_Documento": "73772",
+    "Nome_Companhia": "CIA ESTADUAL DE ÁGUAS E ESGOTOS - CEDAE",
+    "ID_Capital_Social_Reducao": "8972",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "90050693404",
+    "Year": 2017,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2017.csv"
+  },
+  {
+    "CNPJ_Companhia": "62.002.886/0001-60",
+    "Data_Referencia": "2017-01-01",
+    "Versao": "5",
+    "ID_Documento": "73690",
+    "Nome_Companhia": "SAO PAULO TURISMO S.A.",
+    "ID_Capital_Social_Reducao": "8959",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "2939",
+    "Year": 2017,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2017.csv"
+  },
+  {
+    "CNPJ_Companhia": "62.002.886/0001-60",
+    "Data_Referencia": "2017-01-01",
+    "Versao": "5",
+    "ID_Documento": "73690",
+    "Nome_Companhia": "SAO PAULO TURISMO S.A.",
+    "ID_Capital_Social_Reducao": "8959",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe B",
+    "Quantidade_Acoes": "419",
+    "Year": 2017,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2017.csv"
+  }
+]

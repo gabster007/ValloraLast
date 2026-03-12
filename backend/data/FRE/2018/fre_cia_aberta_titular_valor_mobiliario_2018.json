@@ -1,0 +1,15 @@
+[
+  {
+    "CNPJ_Companhia": "29.845.329/0001-35",
+    "Data_Referencia": "2018-05-01",
+    "Versao": "4",
+    "ID_Documento": "80270",
+    "Nome_Companhia": "COPISEC SECURITIZADORA DE CRÉDITOS FINANCEIROS S.A.",
+    "Valor_Mobiliario": "Debêntures",
+    "Quantidade_Pessoa_Fisica": "0",
+    "Quantidade_Pessoa_Juridica": "0",
+    "Quantidade_Investidor": "0",
+    "Year": 2018,
+    "Source_File": "fre_cia_aberta_titular_valor_mobiliario_2018.csv"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "CNPJ_Companhia": "01.258.945/0001-70",
+    "Data_Referencia": "2019-01-01",
+    "Versao": "1",
+    "ID_Documento": "84729",
+    "Nome_Companhia": "GRUCAI PARTICIPACOES S.A.",
+    "ID_Capital_Social_Reducao": "10274",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe B",
+    "Quantidade_Acoes": "9831",
+    "Year": 2019,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2019.csv"
+  },
+  {
+    "CNPJ_Companhia": "01.258.945/0001-70",
+    "Data_Referencia": "2019-01-01",
+    "Versao": "1",
+    "ID_Documento": "84729",
+    "Nome_Companhia": "GRUCAI PARTICIPACOES S.A.",
+    "ID_Capital_Social_Reducao": "10275",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "117102",
+    "Year": 2019,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2019.csv"
+  },
+  {
+    "CNPJ_Companhia": "07.253.321/0001-47",
+    "Data_Referencia": "2019-01-01",
+    "Versao": "1",
+    "ID_Documento": "84438",
+    "Nome_Companhia": "CARBOMIL SA MINER. E INDUSTRIA",
+    "ID_Capital_Social_Reducao": "10226",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "1",
+    "Year": 2019,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2019.csv"
+  },
+  {
+    "CNPJ_Companhia": "14.998.371/0001-19",
+    "Data_Referencia": "2019-01-01",
+    "Versao": "10",
+    "ID_Documento": "92853",
+    "Nome_Companhia": "J. MACEDO S.A.",
+    "ID_Capital_Social_Reducao": "11168",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "1642891",
+    "Year": 2019,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2019.csv"
+  },
+  {
+    "CNPJ_Companhia": "14.998.371/0001-19",
+    "Data_Referencia": "2019-01-01",
+    "Versao": "10",
+    "ID_Documento": "92853",
+    "Nome_Companhia": "J. MACEDO S.A.",
+    "ID_Capital_Social_Reducao": "11168",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe B",
+    "Quantidade_Acoes": "41",
+    "Year": 2019,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2019.csv"
+  },
+  {
+    "CNPJ_Companhia": "33.352.394/0001-04",
+    "Data_Referencia": "2019-01-01",
+    "Versao": "13",
+    "ID_Documento": "95108",
+    "Nome_Companhia": "CIA ESTADUAL DE ÁGUAS E ESGOTOS - CEDAE",
+    "ID_Capital_Social_Reducao": "11414",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "90050693404",
+    "Year": 2019,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2019.csv"
+  },
+  {
+    "CNPJ_Companhia": "62.002.886/0001-60",
+    "Data_Referencia": "2019-01-01",
+    "Versao": "5",
+    "ID_Documento": "94270",
+    "Nome_Companhia": "SAO PAULO TURISMO S.A.",
+    "ID_Capital_Social_Reducao": "11336",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "2939",
+    "Year": 2019,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2019.csv"
+  },
+  {
+    "CNPJ_Companhia": "62.002.886/0001-60",
+    "Data_Referencia": "2019-01-01",
+    "Versao": "5",
+    "ID_Documento": "94270",
+    "Nome_Companhia": "SAO PAULO TURISMO S.A.",
+    "ID_Capital_Social_Reducao": "11336",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe B",
+    "Quantidade_Acoes": "419",
+    "Year": 2019,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2019.csv"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "CNPJ_Companhia": "01.258.945/0001-70",
+    "Data_Referencia": "2011-01-01",
+    "Versao": "2",
+    "ID_Documento": "17079",
+    "Nome_Companhia": "GRUCAI PARTICIPACOES S.A.",
+    "ID_Capital_Social_Reducao": "2148",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe B",
+    "Quantidade_Acoes": "9831",
+    "Year": 2011,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2011.csv"
+  },
+  {
+    "CNPJ_Companhia": "01.258.945/0001-70",
+    "Data_Referencia": "2011-01-01",
+    "Versao": "2",
+    "ID_Documento": "17079",
+    "Nome_Companhia": "GRUCAI PARTICIPACOES S.A.",
+    "ID_Capital_Social_Reducao": "2149",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "117102",
+    "Year": 2011,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2011.csv"
+  },
+  {
+    "CNPJ_Companhia": "07.253.321/0001-47",
+    "Data_Referencia": "2011-01-01",
+    "Versao": "1",
+    "ID_Documento": "9571",
+    "Nome_Companhia": "CARBOMIL SA MINER. E INDUSTRIA",
+    "ID_Capital_Social_Reducao": "1399",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "1",
+    "Year": 2011,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2011.csv"
+  },
+  {
+    "CNPJ_Companhia": "09.400.937/0001-29",
+    "Data_Referencia": "2011-01-01",
+    "Versao": "4",
+    "ID_Documento": "18289",
+    "Nome_Companhia": "BERNA PARTICIPAÇÕES SA",
+    "ID_Capital_Social_Reducao": "2237",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "225497",
+    "Year": 2011,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2011.csv"
+  },
+  {
+    "CNPJ_Companhia": "24.956.666/0001-86",
+    "Data_Referencia": "2011-01-01",
+    "Versao": "4",
+    "ID_Documento": "13130",
+    "Nome_Companhia": "CLARION S/A AGROINDUSTRIAL",
+    "ID_Capital_Social_Reducao": "1749",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "1",
+    "Year": 2011,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2011.csv"
+  },
+  {
+    "CNPJ_Companhia": "33.200.049/0001-47",
+    "Data_Referencia": "2011-01-01",
+    "Versao": "2",
+    "ID_Documento": "10434",
+    "Nome_Companhia": "HOTEIS OTHON S.A. - EM RECUPERAÇÃO JUDICIAL",
+    "ID_Capital_Social_Reducao": "1514",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "1",
+    "Year": 2011,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2011.csv"
+  },
+  {
+    "CNPJ_Companhia": "33.352.394/0001-04",
+    "Data_Referencia": "2011-01-01",
+    "Versao": "5",
+    "ID_Documento": "16208",
+    "Nome_Companhia": "CIA ESTADUAL DE ÁGUAS E ESGOTOS - CEDAE",
+    "ID_Capital_Social_Reducao": "2065",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "1",
+    "Year": 2011,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2011.csv"
+  }
+]

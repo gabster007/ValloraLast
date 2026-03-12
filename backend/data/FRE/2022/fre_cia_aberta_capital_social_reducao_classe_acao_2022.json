@@ -1,0 +1,74 @@
+[
+  {
+    "CNPJ_Companhia": "07.253.321/0001-47",
+    "Data_Referencia": "2022-01-01",
+    "Versao": "1",
+    "ID_Documento": "116818",
+    "Nome_Companhia": "CARBOMIL SA MINER. E INDUSTRIA",
+    "ID_Capital_Social_Reducao": "13847",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "1",
+    "Year": 2022,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2022.csv"
+  },
+  {
+    "CNPJ_Companhia": "14.998.371/0001-19",
+    "Data_Referencia": "2022-01-01",
+    "Versao": "8",
+    "ID_Documento": "125398",
+    "Nome_Companhia": "J. MACEDO S.A.",
+    "ID_Capital_Social_Reducao": "14790",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "1642891",
+    "Year": 2022,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2022.csv"
+  },
+  {
+    "CNPJ_Companhia": "14.998.371/0001-19",
+    "Data_Referencia": "2022-01-01",
+    "Versao": "8",
+    "ID_Documento": "125398",
+    "Nome_Companhia": "J. MACEDO S.A.",
+    "ID_Capital_Social_Reducao": "14790",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe B",
+    "Quantidade_Acoes": "41",
+    "Year": 2022,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2022.csv"
+  },
+  {
+    "CNPJ_Companhia": "33.352.394/0001-04",
+    "Data_Referencia": "2022-01-01",
+    "Versao": "7",
+    "ID_Documento": "125340",
+    "Nome_Companhia": "CIA ESTADUAL DE ÁGUAS E ESGOTOS - CEDAE",
+    "ID_Capital_Social_Reducao": "14769",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "90050693404",
+    "Year": 2022,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2022.csv"
+  },
+  {
+    "CNPJ_Companhia": "62.002.886/0001-60",
+    "Data_Referencia": "2022-01-01",
+    "Versao": "9",
+    "ID_Documento": "126964",
+    "Nome_Companhia": "SAO PAULO TURISMO S.A.",
+    "ID_Capital_Social_Reducao": "14922",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe A",
+    "Quantidade_Acoes": "2939",
+    "Year": 2022,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2022.csv"
+  },
+  {
+    "CNPJ_Companhia": "62.002.886/0001-60",
+    "Data_Referencia": "2022-01-01",
+    "Versao": "9",
+    "ID_Documento": "126964",
+    "Nome_Companhia": "SAO PAULO TURISMO S.A.",
+    "ID_Capital_Social_Reducao": "14922",
+    "Tipo_Classe_Acao_Preferencial": "Preferencial Classe B",
+    "Quantidade_Acoes": "419",
+    "Year": 2022,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_classe_acao_2022.csv"
+  }
+]

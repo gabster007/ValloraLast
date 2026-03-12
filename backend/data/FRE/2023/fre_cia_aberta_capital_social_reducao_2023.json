@@ -1,0 +1,22 @@
+[
+  {
+    "CNPJ_Companhia": "02.635.522/0001-95",
+    "Data_Referencia": "2023-03-31",
+    "Versao": "8",
+    "ID_Documento": "129807",
+    "Nome_Companhia": "JALLES MACHADO S.A.",
+    "ID_Capital_Social_Reducao": "14999",
+    "Data_Deliberacao": "2020-12-31",
+    "Data_Reducao": "2020-12-31",
+    "Valor_Total_Reducao": "46393737.58",
+    "Quantidade_Acoes_Ordinarias": "0",
+    "Quantidade_Acoes_Preferenciais": "0",
+    "Quantidade_Total_Acoes": "0",
+    "Reducao_Capital_Anterior": "8.998009",
+    "Valor_Restituido_Por_Acao": "0.00000000",
+    "Forma_Restituicao": "Cisão de bens e direitos incorporados na Agrojalles S.A.",
+    "Razao_Reducao": "Otimização organizacional e estrutural, em 31 de dezembro de 2020, segregando atividades não relacionadas diretamente ao seu negócio principal.",
+    "Year": 2023,
+    "Source_File": "fre_cia_aberta_capital_social_reducao_2023.csv"
+  }
+]
