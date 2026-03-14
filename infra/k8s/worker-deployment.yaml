@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: vallora-worker
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: vallora-worker
+  template:
+    metadata:
+      labels:
+        app: vallora-worker
+    spec:
+      containers:
+        - name: worker
+          image: REGION-docker.pkg.dev/PROJECT/vallora/worker:latest
+          envFrom:
+            - secretRef:
+                name: vallora-secrets

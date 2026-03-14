@@ -1,0 +1,1 @@
+Vallora chart installed. Configure secrets, ingress, and Cloud SQL connectivity before production traffic.

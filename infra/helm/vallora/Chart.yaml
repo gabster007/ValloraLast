@@ -1,0 +1,4 @@
+apiVersion: v2
+name: vallora
+version: 0.1.0
+description: Vallora platform chart

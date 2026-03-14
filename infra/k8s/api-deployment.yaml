@@ -1,0 +1,33 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: vallora-api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: vallora-api
+  template:
+    metadata:
+      labels:
+        app: vallora-api
+    spec:
+      containers:
+        - name: api
+          image: REGION-docker.pkg.dev/PROJECT/vallora/api:latest
+          ports:
+            - containerPort: 8000
+          envFrom:
+            - secretRef:
+                name: vallora-secrets
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: vallora-api
+spec:
+  selector:
+    app: vallora-api
+  ports:
+    - port: 80
+      targetPort: 8000

@@ -1,0 +1,17 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "include": [
+    "apps",
+    "packages",
+    "tests"
+  ],
+  "exclude": [
+    "backend",
+    "apps/web",
+    "**/__pycache__",
+    "**/node_modules"
+  ],
+  "pythonVersion": "3.14",
+  "typeCheckingMode": "basic"
+}

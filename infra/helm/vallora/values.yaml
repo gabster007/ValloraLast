@@ -1,0 +1,9 @@
+image:
+  api: REGION-docker.pkg.dev/PROJECT/vallora/api:latest
+  worker: REGION-docker.pkg.dev/PROJECT/vallora/worker:latest
+  web: REGION-docker.pkg.dev/PROJECT/vallora/web:latest
+
+replicaCount:
+  api: 2
+  worker: 1
+  web: 2
